@@ -19,7 +19,7 @@
 ## 👨‍💻 About Me
 
 - 🔭 I’m currently working on **Web Development Projects**
-- 🌱 I’m currently learning **Deep Learning, NLP, Generative AI, and MLOps**
+- 🌱 I’m currently learning ** Generative AI **
 - 👯 I’m looking to collaborate on **Open Source Web Development Projects**
 - 💬 Ask me about **Python, SQL, Web Development, Django**
 - 📫 Reach me at **vishalsaroha475@gmail.com**
